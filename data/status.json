@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:10:54+01:00",
+  "updatedAt": "2026-11-28T15:58:03+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -18,12 +18,11 @@
       "state": "waiting",
       "lastRunAt": "2026-11-28T05:47:40Z",
       "nextRunAt": "2026-11-29T05:47:00Z",
-      "summary": "Gestart om 06:47; de chat staat in Cowork. 6 urgente taken voor vandaag.",
-      "approvalsPending": 6,
+      "summary": "Gestart om 06:47; de chat staat in Cowork. 5 urgente taken voor vandaag.",
+      "approvalsPending": 5,
       "todo": [
         "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
         "Lead spouwmuurisolatie: terugkoppeling afwachten (deadline verlopen)",
-        "Lead kozijnen: subsidies toelichten (deadline verlopen)",
         "Lead kozijnen: terugkoppeling fabrikant afwachten (urgentie hoog)",
         "Lead energielabel: label afmaken (urgentie hoog)",
         "DIH administratie: kosten opheffen (urgentie hoog)"
@@ -31,9 +30,9 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "C+H2z99NygS9p0eUrFTrvg==",
-        "iv": "sH8dGUGsimKVDe40",
-        "ct": "UZlmlR6k+K677vJ10m4+VhWvos0VZ5MXnrutzvzaFClKgtY/5OOaK/hT6A3yGPjYY3qju1ISAaiMf6ygdl+a5OBxHTZmn+HvCMZwlA2m0km22nPq387d4tVrfLHk9vBU3AFjVL1WXSkTKyQ3Pk/7qSUBrQpAH2qEK5MAHlK+ys3DXA7eP6tgQw1koKuJXA5VouQNdN+V16IZQJq6r5NC1UDScVoEZ6UaibOX8xaI+Duxf2AjXDflsLx6kHXQxYbCYSTQCygjniBPNDjQCGL8yKNWbEz1s1+XD2WA/tzw4W22Wd5KQh8R7bshbL24z1x+4LS4l6kDVjj3FKtneqkyjPHqgGa8M32HlJ7I1Rnkc5GrdDsNKduwZbV8ppM36M3lFCz2VHozojSkhjQuLZ7Jgt0e2tataAZ3dk2iq1QxdxJL0OxIZTbZPj7CeWN4h5g+jKV5kXcBh1hch1vq5J4g7N3XO8MycX58PrpVNoWzES8LZwUnYFswD8wBPML2RI7vUxfZDdV4BEm1dRwUUQSPW/lk"
+        "salt": "AOvXt4DKorLsFmmft5pE5A==",
+        "iv": "wrwqAKZBKNYGqrBl",
+        "ct": "66t2sdoE7XeghipXz3pMHgyCQb1Bbw4fAdjsFtlimzeuMsAU31RqMxcxESKCC4SyYshnylRk7R/LLUX6q1HOJRM6hy466MA0EZghe09SeW+aStVvQkbLkluslL62+QBxmPFX3uMidp8k2Jw6BiD1V8cOPTYi3UAXl4rGn6Kj38ZYJMZmiNZh4B+U3rSPdnSYilGwHFm3he4SWrKkqB2x8iyro9Y7okRgiwjd5g2j9bPAp9IWHmQxggKQIakiwFkd9ryJoxLt7JnRgqEht/TZWdv2p5YEc0vQSxSDJnfvoaHeRGqomHenMiS7Z/V7e1ngzJ2k9kJHEPZTwimxRKh89VNWGdSf2drnygt9Q9nXJk04xQLriT+YSMZxn9VchUFaygtEoMLV4RrS4fduxFf4ksMyQ6zbKZpHCpOL0EOh0bkUDQZBqMsufU1/pm7TUzQUUpCIgxhAbnUN8zDqq7IUmw=="
       }
     },
     "dih-linkedin": {
