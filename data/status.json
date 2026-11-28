@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:10:38+01:00",
+  "updatedAt": "2026-11-29T00:20:00+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -18,21 +18,22 @@
       "state": "waiting",
       "lastRunAt": "2026-11-28T06:47:40+01:00",
       "nextRunAt": "2026-11-29T06:47:00+01:00",
-      "summary": "Gestart om 06:47; dashboard bijgewerkt om 06:50 (chat in Cowork). 5 urgente taken voor vandaag.",
-      "approvalsPending": 5,
+      "summary": "Gestart om 06:47; dashboard bijgewerkt om 06:50 (chat in Cowork). 6 urgente taken voor vandaag.",
+      "approvalsPending": 6,
       "todo": [
         "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
         "Lead spouwmuurisolatie: reactie afwachten (deadline verlopen)",
-        "Lead kozijnen: reactie leverancier en klant afwachten (urgentie hoog)",
-        "Lead energielabel: label afmaken (urgentie hoog)",
-        "DIH administratie: kosten opheffen (urgentie hoog)"
+        "Lead kozijnen: reactie leverancier en klant afwachten (morgen)",
+        "Lead energielabel: label afmaken (morgen)",
+        "Lead kozijnen: subsidies toelichten (morgen)",
+        "Lead spouwmuurisolatie: ISDE-subsidie aanvragen (morgen)"
       ],
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "cjT4aGcmUH+Xyq/zQUaxzg==",
-        "iv": "M+5JWWO15OcreM9a",
-        "ct": "9xKiKgBB8PlkG6/VsbP+JjU+PO6srhzpP97eFvynQ3Qy+HKlUh07uzeOAiISXOnHl96spsKHc4jbhyhpkrGznt+01NlWCaaq/C5vJlqBKT1vc7AJycuXxRAawj18bRE+YMFV5bwludOWW2guU2OAxKBkNU4pn8o4ZiKJ4BwDRQ/Y1yMgaa/uplEJhbmg/aHJUUKbdoBLKKvH3ED4xW6oE1TPnCFuq423p1QYYYOQKJCfypWwSBOL6GRTd/1szKV7atN1D9TGp5pLrbxpUdsuh5HoO4E+wtxmOA8jdSXEJEKp/AzExh8TIrcYn4luUrDTEuf2kw5NJ4oOW4IVsEFWty5HbcCvz6njLjk3+6sMx1zYV3/pItAs4YL+E3DzNnxe0Y4AsDYTuix/MtvtxUHV3DgO0xpS4JVUR+KLdpt3KO1fDGH04j7l/rBPqn1hS5I2uiZfnbSZKtNdv9QrzQ=="
+        "salt": "FggoEDcFHruTEmwZPCxfJQ==",
+        "iv": "UNIGO8NnxkwOrfZE",
+        "ct": "h2jqNLuwsCkPoKgtkXeTb67esjhypdeJ2HoKsuFl/1s77tMXOgjWfswAPHgFWTQeqs9oiSiBP+BJu8EPGJstJbJSbLvM6ZbHjKGBxJqvOPSXHi3KvDyAjIJxOsRf90XT0H5605rE0aMACjH3JI+XBiLZ8djWaJUGSR2Xb9LHcEPL6CICNNPmb09yPhsL6NmynWi5MasZxbKfsziksdB+wM+TOijYRx/5h9D5l/r17m23j5XrcUYUk1bljNim4ltanyill7UFpjwPK3aqdPqu9GiV2yGT5FhOhjIb3d01RNmd7GZfaub5g4rNMg4UWjaldohWOLRsjAMuqJlx8fqvq52u/eYFzDx1vIPoogqSlIgD1YhUv9fGm/rjJw9iHCeVi138MoV28NYfE+yPB+9qCr17ZvTbyoGaz1tgLK1Qci6CIthkqHGgP3CzhQ6RK9AfNv8XxxjEuhoDx0AHhisX2EY1kBkgl9Q3eyzJZ1a+q7UpqEZRT7qiXNQuDb+okxELJ63maLzzPrF/FA=="
       }
     },
     "dih-linkedin": {
