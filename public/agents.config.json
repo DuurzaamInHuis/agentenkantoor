@@ -112,7 +112,7 @@
       "role": "planning",
       "description": "Plant Instagram-posts rond bijzondere weermomenten",
       "schedule": "Dagelijks 06:45",
-      "triggerName": "DIH Instagram weermomenten|Agent: DIH Instagram weermomenten|DIH · Instagram weermomenten",
+      "triggerName": "DIH Instagram weermomenten|Agent: DIH Instagram weermomenten|DIH · Instagram weermomenten|DIH AGENT · Instagram weermomenten",
       "triggerMatch": "exact",
       "planned": false
     },
@@ -124,7 +124,7 @@
       "role": "taken",
       "description": "Ververst elke ochtend het DIH-dashboard en zet klaar welke taken vandaag urgent zijn",
       "schedule": "Dagelijks 06:47",
-      "triggerName": "Dashboard Duurzaam In Huis dagelijks verversen|Agent: DIH Dashboard dagelijks verversen|DIH · Dashboard dagelijks verversen",
+      "triggerName": "Dashboard Duurzaam In Huis dagelijks verversen|Agent: DIH Dashboard dagelijks verversen|DIH · Dashboard dagelijks verversen|DIH AGENT · Dashboard dagelijks verversen",
       "triggerMatch": "exact",
       "planned": false
     },
