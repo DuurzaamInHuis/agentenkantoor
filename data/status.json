@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-11-28T18:42:29+01:00",
+  "updatedAt": "2026-11-28T19:31:04+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
-      "nextRunAt": "2026-11-29T08:46:00Z",
-      "summary": "Nog niet gestart; eerste run zondag 29-11 om 09:46.",
+      "nextRunAt": "2026-11-29T09:46:00+01:00",
+      "summary": "Nog niet gedraaid; eerste run zondag 29 november om 09:46.",
       "approvalsPending": 0
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-11-28T05:45:29Z",
-      "nextRunAt": "2026-11-29T05:45:00Z",
+      "lastRunAt": "2026-11-28T06:45:29+01:00",
+      "nextRunAt": "2026-11-29T06:45:00+01:00",
       "summary": "Gestart om 06:45; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
       "state": "waiting",
-      "lastRunAt": "2026-11-28T05:47:40Z",
-      "nextRunAt": "2026-11-29T05:47:00Z",
-      "summary": "Gestart om 06:47; de chat staat in Cowork. 5 urgente taken voor vandaag.",
+      "lastRunAt": "2026-11-28T06:47:40+01:00",
+      "nextRunAt": "2026-11-29T06:47:00+01:00",
+      "summary": "Gestart om 06:47; dashboard bijgewerkt om 06:50 (chat in Cowork). 5 urgente taken voor vandaag.",
       "approvalsPending": 5,
       "todo": [
         "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
-        "Lead spouwmuurisolatie: terugkoppeling afwachten (deadline verlopen)",
-        "Lead kozijnen: terugkoppeling fabrikant afwachten (urgentie hoog)",
+        "Lead spouwmuurisolatie: reactie afwachten (deadline verlopen)",
+        "Lead kozijnen: reactie leverancier en klant afwachten (urgentie hoog)",
         "Lead energielabel: label afmaken (urgentie hoog)",
         "DIH administratie: kosten opheffen (urgentie hoog)"
       ],
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "toDpVpRvdXsY7uSnArU7fQ==",
-        "iv": "Uiku+cKocLL7GF/S",
-        "ct": "+j9ll0ATSaQI0McPu6sfFy3Rh7Jf6gGYxrmQln4uT7HiGrEpSMEDs4gO7FLZ53opBV7o8lIMH9loo6Ehn3VamvyR5I4VbpcZUGNUXTLKRQU521V1PSbag3Qlk1WiftRY0cMqRl3DW+vYmZ87ueqtoOsP6fFTztpCRoHBrJtWR1+gUW9sq6rEhaODDumcfHhoGVHFgD1P41WD3/ujf2wNqUnMIg+JMSF8Ku3+HNU1aYUbfPvvTn+x1Im0xtOwqH0zIZk88/Czxs5v5+rAiigyrbyNmS5TK0NT/m8N8W0KUrzxJZWuXlDi8pzUDGAv3kJeEd923RYK3x9U8+Bl/zN0no2VSWux1zvrNbYYdxNpEelEfUl1luvjTRf14tUFPq79SvVnFVWWPs327Ig4gqpDN8TiK2QAOBlOJCtGROECRNcwm/UqdSIMTTqVlpbClkMHGVVZS1MuD0SzBSyzHbouHw=="
+        "salt": "LZAzfBZXLVP4bX8syDfesw==",
+        "iv": "b6JhDPtqxraiEXbJ",
+        "ct": "x/6a8EfTAP8N6FElKvu09AQJkLvjFe5tkTAf/HuqmuRxDvJ2Vfw9EEyDNcrG0uyD/8vMU2YzvqZCTfzvROgPWkK6oSXBbQB+Se0ba6RPmG8oHGyS3WjmpT3mbprE5D4dp5vvzPNw1xmhud+W5Xs9EeeiCSQJWjexfccV8/AvUPBCg2n+d1Ur9Z6nu59CRg1NlY12ZkhpZqIo2hXyiLHmvQWJNAFkZwNLvqp34Fd6osZxTY4xRjABlAcu1Afy5MVoawpnJQDRHPmfSYz101x7+9QPjBxholycRsnRsNuIZM4vs4tCPBjwYChGVJdZrquDabC4rzcwzTUiT8ld03k/1aQMMSnWm/nDgOOVgoVrUizqW21ytZ+nbUdAcn4hWSf7MyUQy8bV7KDOkPAceGmNexZS48Z4IONivlf4Yoz3Bn7qV3cshmr96gbakOD/yblVft0cf2VNjFRgmTT4sQ=="
       }
     },
     "dih-linkedin": {
       "state": "idle",
-      "nextRunAt": "2026-11-30T07:37:00Z",
-      "summary": "Nog niet gestart; eerste run maandag 30-11 om 08:37.",
+      "nextRunAt": "2026-11-30T08:37:00+01:00",
+      "summary": "Nog niet gedraaid; eerste run maandag 30 november om 08:37.",
       "approvalsPending": 0
     },
     "casoleo-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-11-22T09:04:44Z",
+      "lastRunAt": "2026-11-22T10:04:44+01:00",
       "lastRunStatus": "succeeded",
-      "nextRunAt": "2026-11-29T08:58:00Z",
-      "summary": "Twee carrousels gemaakt en na akkoord ingepland; planning tot half december staat.",
+      "nextRunAt": "2026-11-29T09:58:00+01:00",
+      "summary": "Twee carrousels gemaakt en na akkoord ingepland; planning staat tot half december, za 12-12 nog vrij.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixcRu8mBPRKZgWWEtbP"
     },
     "casoleo-video": {
       "state": "idle",
-      "lastRunAt": "2026-11-26T12:42:56Z",
+      "lastRunAt": "2026-11-26T13:42:56+01:00",
       "lastRunStatus": "succeeded",
-      "nextRunAt": "2026-12-03T12:40:00Z",
-      "summary": "Laadpaal-video (49 s, AI-stem) staat als concept klaar en moet vóór 15-12 online. Feiten gecheckt.",
+      "nextRunAt": "2026-12-03T13:40:00+01:00",
+      "summary": "Laadpaal-video (49 s, AI-stem) staat als concept in Publora; moet vóór 15-12 online. Feiten gecheckt.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixcEpdTKuxf8WwC4EGt"
     },
     "casoleo-maandbriefing": {
       "state": "idle",
-      "nextRunAt": "2026-12-01T08:38:00Z",
-      "summary": "Nog niet gestart; eerste briefing op 1 december om 09:38.",
+      "nextRunAt": "2026-12-01T09:38:00+01:00",
+      "summary": "Nog niet gedraaid; eerste run op 1 december om 09:38.",
       "approvalsPending": 0
     }
   }
