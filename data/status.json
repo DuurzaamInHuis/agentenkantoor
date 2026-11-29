@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:05:18+01:00",
+  "updatedAt": "2026-11-29T08:10:40+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -31,9 +31,9 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "jPDHxE5qgiIOyWmtP86UvA==",
-        "iv": "v5bSN8QVYMlIbGju",
-        "ct": "No3Nx4nfhEWU3QcH5q3GyLvoMh8jKMJCMVbubAuwyEtA9BYGicK/cedRkmq6mNfntyosWSQ8UCyCTi3CApHIjmnqbnD33jrHb1vL1yjf+DcW0yAXafj7gVpldjWmks3lEsz4lPRfl+CP+gXPmxapfXcsTaw0xZ2dEZGR6uzY4OrYLLXVD1xo5DTAWVh6r4vcn2nKj2cy2EoZuT2KnbsPipvoNNFHKBs1212z8x0tw8PpRm9ay5irV9hq6UAiyI6B0MvQjhMdnAEy3Yk6tT9p2gMHtHkVoEgHmyznH/nmfXGGjPXrpQEnYQTeks4F8HI/q/9LFiKBenYOFb7MkstKuvoE2sYtDTLiuW89eDPsC3xh0YvfI1KijPFaw+rQ1fCpQgl12GkoM77N//Hx31862Dk9JzvUuK6Y+WkpxwbkiuHdcc3fucaGuV3Jzp7hQXK55MsgFbpUIZ12mQUrDqIR4CP7LHyhznTH4/YNGlO3CRKpjsaDUpIsWV/b/WcNkGSbloU="
+        "salt": "na/4XeMghYxsmDPEMzCVwA==",
+        "iv": "s56gQp7qOyjF52ur",
+        "ct": "WXTYLu/oxI21W5rrJFAp6mePONIk1wmx3HaRi9qitxcK4cT4DgZLu/A2fY2MmA99QZ5LganaXNY4rXA3qB46hlD6ZpobT+dt63NnZL+SjEwFK4vHUUj1Jq0zkG758qrjRbu7TWL78pea/NSnJxmtCntffwpcfc3HqKhTgklK/dwhz3xhIVMS1BDE/YPJavpijrj0PzvUglZ2U2qZfltUiR7aO9P9X2qW8aZdfeLD9Q0SdyG8P8efSnX41Q6CPRr/s43doKJ+yHBoGIkYaLnyJW5nCunqSiITG6sw3aM3ZWLVBf3eiL83kyrEQE3aWteM7800N3wzKyaM762hHx8P6m+9dozntuFE9GoRjrPwZyDdEJnvkhV6c5jLGGyQ9nZq5WdwHf30GSyOizWG2D/5kxG/J1OiTH2bB/PtPaxjrecoCOdg2wGToKIO3X2rTnwQgbnx3dkye0Ls2f9rhBoftFabgsU3oL2Cqh/qnyLSfH33+2EyLygBrbSiItC6/r0+tew="
       }
     },
     "dih-linkedin": {
