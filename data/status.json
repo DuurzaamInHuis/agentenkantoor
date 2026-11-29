@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:10:27+01:00",
+  "updatedAt": "2026-11-29T03:10:34+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -26,14 +26,14 @@
         "Lead kozijnen: reactie leverancier en klant afwachten (morgen)",
         "Lead energielabel: label afmaken (morgen)",
         "Lead kozijnen: subsidies toelichten (morgen)",
-        "Lead spouwmuurisolatie: ISDE-subsidie aanvragen (morgen)"
+        "Lead energielabel: label afronden (morgen)"
       ],
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "hg2G0PNbjEucvJP3RlHsQQ==",
-        "iv": "OXdaW00t9UkFfdfO",
-        "ct": "oXLwUqfXVuagGiGGrLdrAL5iVnrXkJ9cnBNKkJO3NBBHSpJvh8N1XZ5Z2H8GtzSeqdNwcskaRlUFH1EBuyq/+hU//0e2HBMRtL9DuZ/zx71sMz8Of7NGCDlorN80GQsgt4xF1Rafz0vSpHxA8TpClN8n/NnR9NvsItHyNeVGVbctEFdNQ0prWACwsWcYrNs/jN1BaDENh+u4aMI338lEkx7YqcWn8kXDnzI9fmskyb6sDpH2zYvUZOyuo26aTHHaZRYAuHc62u4/wlJ0EKri8UmLdLShmGGcfD/lOZpgAB+9wytGMDyfy6jDXNMeDJy1+F9eVBW7lyPVFDVQM5VOWA39qMDNkOrCJvkuNbM2q8dTXT4uQlvpscCmfZcxLjyWjVH86JF+fCZ7NhAf1OE1sihp3eKfwiAqir42nJe5+CMnU0EgZ/dnKhd8mScBuzyuAxsBVrbaKxo46kCwOQMK4scnsvUtqOoB4C2mt/y98XtGm5cIOXwT5v727gkwN1iWQnPguSC12zAH1Q=="
+        "salt": "UZx8A9eoEAF9Mj2Cdvbw3A==",
+        "iv": "8GwE+yvPAYKJTVLk",
+        "ct": "TKma0Kd7DggKebdf5JZt6j/xVIb1F9dpWsuf6Pj48Nsz5LsX7Nd5Gocpr84WePpQP4jx7r1kDossIyHOxdZ46Mh6UttBnKLSBqKHFKgGrhti5bdu6rNZx3rUp9slZgHzJAzzf3Q8FPftlqeHgE2WIaeL+a79wxrIZ2s0ntKjO/87hKVSiZxUW+yY3FU+y8+dTvDy5TecAL3ma7SFhRwbpQSoJfrvtkJNobJDYee54aaVPQ10tpXBWpyydOlZ2OEgYhD6K3r0TEdirHsUN2HVCoHYUEILclpVSKOoLGDGiT81+Lid1eqz5sIl091dKB5QE4lmQN9BJpBR9tvut1lIBk5OitF9f+2Km667IXXRFUzDeg1kvst/Ba7mdIYjuo+PHERJfICXO5P+XAHnwt4X5wR4OLKBT7J1Imtin3m29VJ2DRS3n0J3Vm44GfnhU4hVpj+fEZPxBmAoTLe/11YVCZN4Sq2n/wIFtwF5K5OfiBy7m4TWcJgKQWpZCw=="
       }
     },
     "dih-linkedin": {
