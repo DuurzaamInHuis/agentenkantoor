@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:36:00+01:00",
+  "updatedAt": "2026-12-01T13:10:20+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -64,9 +64,13 @@
       "runUrl": "https://claude.ai/code/session_01JMpixcEpdTKuxf8WwC4EGt"
     },
     "casoleo-maandbriefing": {
-      "state": "paused",
-      "summary": "Routine staat uit; nog niet gedraaid (1 december is overgeslagen).",
-      "approvalsPending": 0
+      "state": "waiting",
+      "lastRunAt": "2026-12-01T12:45:37+01:00",
+      "lastRunStatus": "succeeded",
+      "nextRunAt": "2027-01-01T09:38:00+01:00",
+      "summary": "Briefing december klaar: 2 nieuwe video's, Kelvin in beeld #1 en 3 carrousels voorgesteld. Wacht op akkoord en 2 vragen.",
+      "approvalsPending": 3,
+      "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
     }
   }
 }
