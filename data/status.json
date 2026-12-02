@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:02:12+01:00",
+  "updatedAt": "2026-12-02T08:55:00+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -10,9 +10,9 @@
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-12-01T06:45:58+01:00",
-      "nextRunAt": "2026-12-02T06:45:00+01:00",
-      "summary": "Gestart om 06:45; de chat staat in Cowork.",
+      "lastRunAt": "2026-12-02T06:46:14+01:00",
+      "nextRunAt": "2026-12-03T06:45:00+01:00",
+      "summary": "Gestart om 06:46; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
@@ -31,9 +31,9 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "AzwlUU05u6KVRW9E42co1g==",
-        "iv": "jpsZ53qCs256Vbwh",
-        "ct": "hdHi5sZQ6DVte+QrPYJ76bTUPv94NYEhBDXnKi9rkLklI65opnsHvqJDD03+Q+cywsJ3r+LlNodEHhWNsOwgml3NGWGsc86EUFmeWFO48kebWOMwcTi44Qcn3MuOnDQs5abyZZuLxqIEJlzk0adKmrnsDpTtjBHkfQ8TQzMiB2FTqFaN/FLjV2cKdsQ0rRFht/ZcLP78tCx4RxZR2Gea10GnLJ36oGWK0iaanH6takWTV/k2Oq9v2SUfZ/zPf4inS0cPITe6X0uUflmk03hTHiXhj0y8glBaxwJ0eRfOO25lEm5UQMpyak681bOo0qOuK9Ns/T3E3vcxX7JUXetfPl6Cylu3IGj6md7jWRRT64b6O3z8lr0EcT1ADcNYmmuie6tpuP/OwsawvE2j/y6AlV7TQXs3KC1QDwfph3iF5Sc1M9fdKKt0xy0RaJjiKikyboGcwrmdJQ2zjkx2zY7HuPfZOCwEV+0Yci9+HUkp5k1ija/rVy8o+ngP5qu6q06IwP4K33lagkmG1XgFCvqtcUAauyzofRnj+jotXfcfn5VnfU2tnpjd+scpxZXVmg=="
+        "salt": "dQF33/f9vBWN6gZrw74MBQ==",
+        "iv": "uqDJ67MkqBhFVzm3",
+        "ct": "89FRJsf23bWKRyMdmI5kICEBUuIAoECZNESxApDkirL7OPApYkb2sSEZrNDvL+73kEBTsga608+oU3mkkRK5gKydTlwyayAPi+OLYKNArG2zRjcGVlvjsx1sOIDoudm17LIvLF1idhb3j4Quo1bPoOeGLj3A3Ae2rQKBR+VIXkZKEAF4ggwWshevA/Idh+tx7ASo19ZfHAf3SP2vtZQiKUzBqgwJg0Zk/p/yzm24QQK5EPpf/MFEnvTxiiPxuBh8WMiakXn+qorkyI3+l+fdqrugjTy9qFLAbI/qZel+NpC6jpCy5G/IjuMvtVdl99A8adRzTG4BCQLtxu4Vuir4VoNyKp/8Oou+jvCnMi0kOgmUlb3j1F52WAuVhDQoFXzEFnDiLxo9wWHo0b+xvgeXWk8G+WifipR2IQSd7cIphEPdM9pBhy91aHKDJ+Yiw04/N/GdRLpCb0ypOyvFxhxPFfoBZNHivCmFIJIZpP4k0aE+VQqAMlfpN0DNZbjPSfH5RGeVXuqatG48jYXwC6Ban8Aj7NXLPN1umpUzsdMHg4+4NTUGfUTG8TjylpZEDA=="
       }
     },
     "dih-linkedin": {
