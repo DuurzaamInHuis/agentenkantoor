@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:10:52+01:00",
+  "updatedAt": "2026-12-02T10:56:57+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -31,9 +31,9 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "dQF33/f9vBWN6gZrw74MBQ==",
-        "iv": "uqDJ67MkqBhFVzm3",
-        "ct": "89FRJsf23bWKRyMdmI5kICEBUuIAoECZNESxApDkirL7OPApYkb2sSEZrNDvL+73kEBTsga608+oU3mkkRK5gKydTlwyayAPi+OLYKNArG2zRjcGVlvjsx1sOIDoudm17LIvLF1idhb3j4Quo1bPoOeGLj3A3Ae2rQKBR+VIXkZKEAF4ggwWshevA/Idh+tx7ASo19ZfHAf3SP2vtZQiKUzBqgwJg0Zk/p/yzm24QQK5EPpf/MFEnvTxiiPxuBh8WMiakXn+qorkyI3+l+fdqrugjTy9qFLAbI/qZel+NpC6jpCy5G/IjuMvtVdl99A8adRzTG4BCQLtxu4Vuir4VoNyKp/8Oou+jvCnMi0kOgmUlb3j1F52WAuVhDQoFXzEFnDiLxo9wWHo0b+xvgeXWk8G+WifipR2IQSd7cIphEPdM9pBhy91aHKDJ+Yiw04/N/GdRLpCb0ypOyvFxhxPFfoBZNHivCmFIJIZpP4k0aE+VQqAMlfpN0DNZbjPSfH5RGeVXuqatG48jYXwC6Ban8Aj7NXLPN1umpUzsdMHg4+4NTUGfUTG8TjylpZEDA=="
+        "salt": "46HHCC11B2N3+V4AJ5SsgA==",
+        "iv": "MW9efAIRIEmP5zcC",
+        "ct": "F38MHD8j4advuRTEqVqsAHCxRJP6h0zEAd4jfkSqSsha/Q8wU8yaaJCkvXOMpxszpCh1DIm+KUJsI6Ge13CUYPU4/Sc+40GEVLx9O6tjnQdtGyUG/NbnCvxYZssFemHk97mfOY5mtpKEzAdPFD8+dyPnyTCR0Ok7NHX722wQbOY4dWbpyPfhpyVfIvfTnLjQbm+Lx0VuJBUmhuH89pH7pi2EaNzW+0P5hzk+5MZmwIYhZ1oWT8XCYKmEMegLh17s5WjHDMln7dF4tYUFDs0ph6FyL9ynyVxqrAs3Y0eHAfPOOkC/Htaa2q2Q4/hQQPmKbNk9QiUUyjJCnFTs/Huuu+Zujx0PvGBDW1/AqP8FpiSpDNXZfayWgdqT6cjN7xcVP6icdcJBHH24f2odg/0mNWxC6QmzfGT7+7wOswoyvuqKh3fPpRFfuRepTbvNUmFvvQ9+dALqoHlt5DbFDxzPstFJBjGcFycOvEhLkncM19UPSyh7Q4whUPwHHqX/tvy8cLEyhW4teNCqfBv+3WzxGWQ7ScUqWy2j75+TtSGRJRF1WSxnmdwHEqtMkyFhzA=="
       }
     },
     "dih-linkedin": {
@@ -59,7 +59,7 @@
       "lastRunAt": "2026-11-26T13:42:56+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2026-12-03T13:40:00+01:00",
-      "summary": "Laadpaal-video (49 s, AI-stem) staat als concept in Publora; moet vóór 15-12 online. Feiten gecheckt.",
+      "summary": "Laadpaal-video (49 s, AI-stem) staat als concept in Publora; gepland voor 12-12. Volgende run donderdag.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixcEpdTKuxf8WwC4EGt"
     },
@@ -68,8 +68,8 @@
       "lastRunAt": "2026-12-01T12:45:37+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2027-01-01T09:38:00+01:00",
-      "summary": "Briefing december klaar: 2 nieuwe video's, Kelvin in beeld #1 en 3 carrousels voorgesteld. Wacht op akkoord en 2 vragen.",
-      "approvalsPending": 3,
+      "summary": "Briefing december verwerkt: nieuwe video's in de wachtrij, video's met eigenaar in beeld gepauzeerd. Wacht op 1 vraag over de andere agents.",
+      "approvalsPending": 1,
       "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
     }
   }
