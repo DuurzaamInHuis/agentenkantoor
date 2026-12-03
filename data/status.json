@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:20:49+01:00",
+  "updatedAt": "2026-12-03T22:53:21+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -10,8 +10,8 @@
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-12-02T06:46:14+01:00",
-      "nextRunAt": "2026-12-03T06:45:00+01:00",
+      "lastRunAt": "2026-12-03T06:46:36+01:00",
+      "nextRunAt": "2026-12-04T06:45:00+01:00",
       "summary": "Gestart om 06:46; de chat staat in Cowork.",
       "approvalsPending": 0
     },
@@ -31,9 +31,9 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "9Bq4fEq1DvJZsACMruX/5w==",
-        "iv": "FEk3CbMq/kBpLy03",
-        "ct": "3n407uM+OdlwKAxRgiFLREQn1HoVDz46dTYJGX2wObAQ32s7Yfd5QA/lshOwmG+XBoUmPe2g0wMTFI2BcZi1PXy1NkXsDv9nwvWzMgCLHI69/GbNDBH52hozNVeFf9gtB9qjYJEHROrTj/rP8zM8FfYhwQj/QcsrCaaTIrTA0XZpYYyZmbnZelvhgNSZQiclkDOrh2HzowccRkyBh05PuMkvgRi0f2k1Xiv72qrC1nVHPRK5Cb5oW4ky4gSGeD5gOgBF/DscqHPixkbL1/WHX+ZhPKT4yz0YDOn9LvrVkrgUf5lHmIACFTokSmHa373evi9krOK1oA7qpFKtBccWM168Q4D6n/wT74RNwFb8RF9j5nYcXs/gusu8QyGGjLyebaAfLqJiFbWUzd1tXIb+tPUb7seWRF5YFEo+sMOIALqf3CGiixjnNLfz47ZvaH8UXw+5AlxaLGx8oBHj1mBDhxP04s1GZMk8E4iKb6SgNfSm9sy3yB4NRhiUSk/3xtJ6VkZRYBjmyIsNc/Io1+xxzXT5N1nJzQ2GDyPUC54mlf8HrUkGGMymzp52lcthnQ=="
+        "salt": "VEEQDZ/nFFrR1+4mdMtDNA==",
+        "iv": "supGf/LA/XZKeOoD",
+        "ct": "KmSI+gBMrCEz6RxUDuvrJeebUH5yFiBGe8prs7rw2SRgxAJwMWzDl/4bFAiFYkQlrw2OglpAbVM0XkYUS/hycacHTJK9Dm1k5o29HngkjPzmKtEN4Jz/Yo75edFeca6Q2LVJGeQQz5aQsZ+T/DZZeLeOziwN00RRETKpJ5ZLgsgYx8HthjMIw2SKxnpcsD8oXVjKQOg/0PlE4TxVDmfF9urZsLruTWG9RrAshgoaOaEMhzoB3/JZJWYeMb29Ws3tvqiaC09Q6jHaDG5qn49oKsvuuk1qmQwAEKxmIWsg7uoqFvJ9MVCg/lr+RTDJCp3+LOFlDq7Km95ysyZ8ZoP1Ffy3h2M2HKtJzZA5rUO0vSRe6HL/EfjSOZEaaIXnh/tFhktO4FQfFdZH2wBBKCKPaB3tZjU0G4GW7p6NbE+KI8QKUitalPUtjKOh9Cm3/nR49B1s+n8jHPoobilL8iDEpMz8vhOuyn5R6XeUdHbTjDLtdsRZNeeuUYKzoFkjTMtSUyrA/kCGwJATwnjPRfPecLpFa7FBKCxvGyx78wo1XfVztzzV2yP055Z7oRdjmw=="
       }
     },
     "dih-linkedin": {
@@ -55,11 +55,10 @@
       "runUrl": "https://claude.ai/code/session_01JMpixbL2dzfpqwzMbG51X4"
     },
     "casoleo-video": {
-      "state": "idle",
+      "state": "paused",
       "lastRunAt": "2026-11-26T13:42:56+01:00",
       "lastRunStatus": "succeeded",
-      "nextRunAt": "2026-12-03T13:40:00+01:00",
-      "summary": "Laadpaal-video (49 s, AI-stem) staat als concept in Publora; gepland voor 12-12. Volgende run donderdag.",
+      "summary": "Routine staat uit. Laatste run 26-11: laadpaal-video als concept in Publora klaargezet.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixcEpdTKuxf8WwC4EGt"
     },
