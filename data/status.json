@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:53:21+01:00",
+  "updatedAt": "2026-12-05T15:58:00+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -10,9 +10,9 @@
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-12-03T06:46:36+01:00",
-      "nextRunAt": "2026-12-04T06:45:00+01:00",
-      "summary": "Gestart om 06:46; de chat staat in Cowork.",
+      "lastRunAt": "2026-12-05T06:45:27+01:00",
+      "nextRunAt": "2026-12-06T06:45:00+01:00",
+      "summary": "Gestart om 06:45; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
