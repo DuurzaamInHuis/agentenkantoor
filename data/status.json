@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-05T16:02:11+01:00",
+  "updatedAt": "2026-12-08T01:28:03+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
-      "lastRunAt": "2026-11-29T09:46:18+01:00",
-      "nextRunAt": "2026-12-06T09:46:00+01:00",
-      "summary": "Gestart op 29-11 om 09:46; de chat staat in Cowork.",
+      "lastRunAt": "2026-12-06T09:46:21+01:00",
+      "nextRunAt": "2026-12-13T09:46:00+01:00",
+      "summary": "Gestart op 06-12 om 09:46; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-12-05T06:45:27+01:00",
-      "nextRunAt": "2026-12-06T06:45:00+01:00",
-      "summary": "Gestart om 06:45; de chat staat in Cowork.",
+      "lastRunAt": "2026-12-07T06:45:56+01:00",
+      "nextRunAt": "2026-12-08T06:45:00+01:00",
+      "summary": "Gestart op 07-12 om 06:45; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
@@ -31,26 +31,24 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "VEEQDZ/nFFrR1+4mdMtDNA==",
-        "iv": "supGf/LA/XZKeOoD",
-        "ct": "KmSI+gBMrCEz6RxUDuvrJeebUH5yFiBGe8prs7rw2SRgxAJwMWzDl/4bFAiFYkQlrw2OglpAbVM0XkYUS/hycacHTJK9Dm1k5o29HngkjPzmKtEN4Jz/Yo75edFeca6Q2LVJGeQQz5aQsZ+T/DZZeLeOziwN00RRETKpJ5ZLgsgYx8HthjMIw2SKxnpcsD8oXVjKQOg/0PlE4TxVDmfF9urZsLruTWG9RrAshgoaOaEMhzoB3/JZJWYeMb29Ws3tvqiaC09Q6jHaDG5qn49oKsvuuk1qmQwAEKxmIWsg7uoqFvJ9MVCg/lr+RTDJCp3+LOFlDq7Km95ysyZ8ZoP1Ffy3h2M2HKtJzZA5rUO0vSRe6HL/EfjSOZEaaIXnh/tFhktO4FQfFdZH2wBBKCKPaB3tZjU0G4GW7p6NbE+KI8QKUitalPUtjKOh9Cm3/nR49B1s+n8jHPoobilL8iDEpMz8vhOuyn5R6XeUdHbTjDLtdsRZNeeuUYKzoFkjTMtSUyrA/kCGwJATwnjPRfPecLpFa7FBKCxvGyx78wo1XfVztzzV2yP055Z7oRdjmw=="
+        "salt": "uP+clYVyWGdWCOGhEP7Eaw==",
+        "iv": "o3wsuWB18C1MUZ23",
+        "ct": "nADwNNZN2uzu8MmQUtnm+S5/3ZdsHhWNfhdp2Y57tSLXtwlrZTphntyxW63G8IWf2vEWnrqvRhsYcXHFD2GZ4a51U4uE3qJHZSh0sBFNbEovEvRPCfXHz6VsRhFUEfuqktbHJwCwRSSa+5lXoip/wRd/mb+pgLd1B2GghjJWO3fq6+jrbXDwRgZR44SaTIB8EDlCxAo1qvqnsT14b7LqxPepXYHDnO3EsndOEMnfcsT2F02iYKpy8gFfmxGHpSi6mOycdgpDe77bPBqauGLlJaWineaMU/h0Zjhgmhqo+wqcYIdmEpilXj9b42K5aro6X0lLsu4H4vqECy/CTJIb52yUfSlfcNxPT+TE/IETh3HHWpXT9OQhOEdVfUfog88rKXNjF1FD1PgpL8FKvcvhoD4RviL9pZ7UHkLNDjZU7ayZn3DhJ0l/v97+BsISCyRGq581jie5YRRNiWQzhQfVHClLwmmR3Av6VQkMHL/u9ArI16iFD75C8tRrqrzjfT3s0evdBpT1s28fEzphzcQuB/Q6e4As5C3Qy6VBErxXZMjExkzZdI4ti4dJLErPjQ=="
       }
     },
     "dih-linkedin": {
-      "state": "error",
+      "state": "paused",
       "lastRunAt": "2026-11-30T22:38:11+01:00",
-      "lastRunStatus": "failed",
-      "nextRunAt": "2026-12-07T08:37:00+01:00",
-      "summary": "Run op 30-11 direct gestopt: weeklimiet bereikt. Geen weekpost gemaakt.",
+      "lastRunStatus": "succeeded",
+      "summary": "Routine staat uit. Laatste run op 30-11 stopte direct door de weeklimiet; geen weekpost gemaakt.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixa6QpAToMEAsCPrnA5"
     },
     "casoleo-instagram": {
-      "state": "error",
+      "state": "paused",
       "lastRunAt": "2026-11-29T12:47:08+01:00",
       "lastRunStatus": "failed",
-      "nextRunAt": "2026-12-06T09:58:00+01:00",
-      "summary": "Run op 29-11 direct gestopt: weeklimiet bereikt. Geen weekplanning gemaakt.",
+      "summary": "Routine staat uit. Laatste run op 29-11 stopte direct: weeklimiet bereikt.",
       "approvalsPending": 0,
       "runUrl": "https://claude.ai/code/session_01JMpixbL2dzfpqwzMbG51X4"
     },
@@ -67,7 +65,7 @@
       "lastRunAt": "2026-12-01T12:45:37+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2027-01-01T09:38:00+01:00",
-      "summary": "Briefing december verwerkt: nieuwe video's in de wachtrij, video's met eigenaar in beeld gepauzeerd. Wacht op 1 vraag over de andere agents.",
+      "summary": "Briefing december goedgekeurd en verwerkt; video's met eigenaar in beeld gepauzeerd. Wacht op 1 vraag over de andere agents.",
       "approvalsPending": 1,
       "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
     }
