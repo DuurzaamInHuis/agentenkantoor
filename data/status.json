@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:27:00+01:00",
+  "updatedAt": "2026-12-10T00:40:26+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -18,23 +18,8 @@
     "dih-dashboard": {
       "state": "paused",
       "lastRunAt": "2026-11-30T06:48:05+01:00",
-      "summary": "Routine staat uit; laatst gestart op 30-11 om 06:48 (Cowork). 6 urgente taken voor vandaag.",
-      "approvalsPending": 6,
-      "todo": [
-        "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
-        "Lead spouwmuurisolatie: status partner opvolgen (deadline verlopen)",
-        "Lead kozijnen: reactie fabrikant opvolgen (deadline verlopen)",
-        "Lead energielabel: label afronden (deadline verlopen)",
-        "Lead kozijnen: subsidies toelichten (deadline verlopen)",
-        "Lead ISDE spouwmuurisolatie: subsidie aanvragen (deadline verlopen)"
-      ],
-      "todoEnc": {
-        "v": 1,
-        "iter": 200000,
-        "salt": "BwbMVFCeyrQ8P9Dh41+jaA==",
-        "iv": "TUsQ1uihPBzMPd07",
-        "ct": "xYjcbwCBtvNrTZ9lS7sG/ZzFXYj6p90BRNH3b5pn6hjqqgyGfykMIU23+iwxzPbbul5KM+DiCqtDAe/mwST9Omd7dYS40LDqVo7Z7YSXqO/BQA2a4sWge409DidwcWw1EshBB+6DI02069NaCtycZbAo3uskTFU1zYmUKq3LzUvz0INCgHF3BII0y6b5U4VPj5cavLjT6JSthAMnlwXoH1Nl0CCmJaB4JDRPLCMmsjXXsP5ZdprRwbW9Ru40jDdnwQ6ekYCiAGWByK5pohLDvWOov1XM0Vhrfo0hCCbB7eKO7LjjBdeo/beXtF03k4NkxDS6Rb/QR1QYxmkx4zyMYh055R3j66CwvbcRtjAz/IScl5PNPX/vY/mlCsOGUKe8apVN3GtNLPXLgby4+/fRJWIygyAitho3TnajQVoAk7n4UVLCqEmuJR0FuvaRNLEeVCmDGSdF3DO9yOVVs6j7vvV9lPXVoPcCM7i3FgEgJyIgm18g/uxLIGh4hzzjUlMdUOsscAzYrjW7SckgsiW/nC+Jbv68sYjaeUjKYx/C05vFSxHeyppaU+/xi6dPdaucvA=="
-      }
+      "summary": "Routine staat uit; laatst gestart op 30-11 om 06:48 (Cowork). Urgente taken konden deze keer niet worden gelezen.",
+      "approvalsPending": 0
     },
     "dih-linkedin": {
       "state": "waiting",
