@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:11:02+01:00",
+  "updatedAt": "2026-12-09T16:40:09+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -10,31 +10,16 @@
     },
     "dih-instagram": {
       "state": "idle",
-      "lastRunAt": "2026-12-08T06:45:30+01:00",
-      "nextRunAt": "2026-12-09T06:45:00+01:00",
-      "summary": "Gestart op 08-12 om 06:45; de chat staat in Cowork.",
+      "lastRunAt": "2026-12-09T06:45:31+01:00",
+      "nextRunAt": "2026-12-10T06:45:00+01:00",
+      "summary": "Gestart op 09-12 om 06:45; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
       "state": "paused",
       "lastRunAt": "2026-11-30T06:48:05+01:00",
-      "summary": "Routine staat uit; laatst gestart op 30-11 om 06:48 (Cowork). 6 urgente taken voor vandaag.",
-      "approvalsPending": 6,
-      "todo": [
-        "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
-        "Lead spouwmuurisolatie: reactie afwachten (deadline verlopen)",
-        "Lead kozijnen: reactie leverancier en klant afwachten (deadline verlopen)",
-        "Lead energielabel: label afmaken (deadline verlopen)",
-        "Lead kozijnen: subsidies toelichten (deadline verlopen)",
-        "Lead ISDE spouwmuur: subsidie aanvragen (deadline verlopen)"
-      ],
-      "todoEnc": {
-        "v": 1,
-        "iter": 200000,
-        "salt": "EyRIsC7SruKub13JTAYvnQ==",
-        "iv": "l/XofBhmaoeleKsk",
-        "ct": "Amm2vnkzqAtswwY994K9j+bKY97eabSi2TVgK37DzweiUCtwlByzjE/BJdD8F7ZKH+vg+iVsbi0I8HLBVMqunocad4HisO0VPCh2HxePQqGYE9Ce2P9+FNHmH8Q72UrK2fYQFEfKWYF98pYUjyPrUYHMlyxTFY5bCxVay8qlq6bBbFDQdgvrTl3EAmG9/9BN17MFlhoIaxg9w+p1sMGfBoGXmaMdDK0mjw6EbzaG+HnuQEmWJQ7fttlexkfWih4zfKWLqDg9todu3K5j+6210el6Wvt9l/SsWKvUqU4EsE3fSSgSNANtZW8oWSrRC3PtRduFEwMjZlfn5GV0OnPPdjhogowaVKvZILqBDXHDD+auNYTgqf+ekn9sGSHOr/PI4ZIlagZGqvkUmxtatzbKagOTfVJUzhbU4tEEan5jBY8VWagSfBv8KCcqamZPHnFOuv9CZ2QsBEKzoo55jq9FWRUyHJQf7J1bbujo3huT2TNx32wNbSBTqq1EHT3ptENY2Z5hYpTEIkzlK6JvtjTD95CQ5OsGe/SsYtT6jduz+Ge2i0B6Z/Jd7WcPp7aBnw=="
-      }
+      "summary": "Routine staat uit; laatst gestart op 30-11 om 06:48 (Cowork). Takenlijst kon niet worden gelezen.",
+      "approvalsPending": 0
     },
     "dih-linkedin": {
       "state": "waiting",
