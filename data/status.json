@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:10:22+01:00",
+  "updatedAt": "2026-12-14T19:10:01+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -37,11 +37,13 @@
       }
     },
     "dih-linkedin": {
-      "state": "paused",
-      "lastRunAt": "2026-12-08T01:58:19+01:00",
+      "state": "waiting",
+      "lastRunAt": "2026-12-14T18:17:14+01:00",
       "lastRunStatus": "succeeded",
-      "summary": "Gepauzeerd. Laatste run op 08-12 geslaagd.",
-      "approvalsPending": 0
+      "nextRunAt": "2026-12-21T08:37:00+01:00",
+      "summary": "Geen concept gemaakt: geen toegang tot de map DIH LinkedIn. Geef toegang en antwoord 'klaar'; check ook of de post van 1 december online staat.",
+      "approvalsPending": 2,
+      "runUrl": "https://claude.ai/code/session_01JMpixcTZ6qaGQS6GVQLJPJ"
     },
     "casoleo-instagram": {
       "state": "waiting",
