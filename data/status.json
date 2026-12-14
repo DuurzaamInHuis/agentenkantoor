@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-14T08:18:34+01:00",
+  "updatedAt": "2026-12-14T17:52:24+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
       "lastRunAt": "2026-12-13T09:46:44+01:00",
       "nextRunAt": "2026-12-20T09:46:00+01:00",
-      "summary": "Gestart op 13-12 om 09:46; de chat staat in Cowork.",
+      "summary": "Gestart op zo 13-12 om 09:46; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-instagram": {
       "state": "idle",
       "lastRunAt": "2026-12-14T06:46:44+01:00",
       "nextRunAt": "2026-12-15T06:46:27+01:00",
-      "summary": "Gestart op 14-12 om 06:46; de chat staat in Cowork.",
+      "summary": "Gestart om 06:46; de chat staat in Cowork.",
       "approvalsPending": 0
     },
     "dih-dashboard": {
       "state": "paused",
       "lastRunAt": "2026-11-30T06:48:05+01:00",
-      "summary": "Routine staat uit; laatst gestart op 30-11 (Cowork). Takenlijst van 29-11: 6 urgente taken voor vandaag.",
+      "summary": "Gepauzeerd; takenlijst sinds 29-11 niet ververst. 6 urgente taken voor vandaag.",
       "approvalsPending": 6,
       "todo": [
         "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
-        "Lead spouwmuurisolatie: reactie partner afwachten (deadline verlopen)",
-        "Lead kozijnen: reactie leverancier en klant afwachten (deadline verlopen)",
+        "Lead spouwmuurisolatie: reactie afwachten (deadline verlopen)",
+        "Lead kozijnen: reactie afwachten (deadline verlopen)",
         "Lead energielabel: label afmaken (deadline verlopen)",
         "Lead kozijnen: subsidies toelichten (deadline verlopen)",
         "Lead ISDE spouwmuurisolatie: subsidie aanvragen (deadline verlopen)"
@@ -31,26 +31,24 @@
       "todoEnc": {
         "v": 1,
         "iter": 200000,
-        "salt": "lToggI8eNtJo+1Cd5a9umA==",
-        "iv": "4WgZYg71UTARIPb+",
-        "ct": "xYVba2akx//wd0NJyen9s62mb6YV+0EoBFKG0rO0I7Dn7MYylluytM5ksySqnfU8RaBIL8xYb9faH2O/UcKg4E8u34zr/uJC5yEP5YKQwchwIsaBeBJJdlzEkPW6ydYMZ5fUd7zas5zlvJ/rATE/lFHkrcwOfAsjM9aChLFpWwdVRKS9lnn2joTG4uepgfHivBf17uZCojNXTyB8ZfoXSSKb3IIPQ4DUQUeUlzC+lxYCJmthaQpbrPMXrBKrcwXAmiecMrYILEjP1F0fJM82JYWzzIPxPy+S+ef/QzbtewNztRDz1wgN/tcC0G7CqZSH5mOLioW0nCzzpeF1tkp1GxZ7B4ehLBcHF6QZGHf9yKp/dCnh/qK/nppxBv+bmmkZkqbJi2wFoVCGC1EtPvxiwTryW/jPeF8EcrZiyFqDvQ5w5FQdZhJ0PRU7X2ojmrZLeIJNSskGNrV3KwDEy3fZx3GZ7ZcKuSLpiMtgpvRrK45B71XLRKehb5D2eYu4Y+5UYveguq4UHSSdMJLf8R85I2fTzPjAq1syPWBu7iAEuXX+WLU/4/vzvHzpT7m2pTbe24bF4Cxa5Q4y/Yk0kGw="
+        "salt": "DFKx6C6lC/wcR12B/GknuQ==",
+        "iv": "2EyEgC/hZoODQHtr",
+        "ct": "9EL0saEi4xsHs8qwIw55SLL6gFxlG8uFH+4hc0XuuEAR0vEFW4HAxwdOb3KNcwaRz0OuEE8nAHySz9RBiAlsb3rv6YlOodCH6PTcxl3YuRXNwr+aD18nVM/3rr2Q3VkfBUepc3t/+sqnc+D53p+CFyIKEaOwF9J1MwqkxhdC7Zy8kRA6oiCzEuHJvl6+L78kcvqZ9AwTMJLkrpKcTYIVM9mSKzqW2vS+7S9z3CRU9Vcsuytr5VrQfMKVuipxaxzBKJCL7r0FEhE/X9Bznl7gF3FA9HMkeB/MED5pou+rz+x1Y9qBPwMs+duTXVqncZ5U865bM7FvlmkHRM6VcA7Xib8JRQaV9rYx03bc9geKKK26cd4kQUdw+0fP7NXyJziF60mdf68uSImWVuNnlAn+GsKufjUoi7Ys1gHCcFBkkUZI+LE6A7X23R9oQ/C38lnRyiz2EodB3VPG47F0/2ewtR3r8espt5uOpMGjmVMg/mWWnI/2vYq7JghHuKCEVm32l1Bl+SqJqhqxA71thcdV2Uh36GxVYGtFd7EUsjyplXuw"
       }
     },
     "dih-linkedin": {
-      "state": "waiting",
+      "state": "paused",
       "lastRunAt": "2026-12-08T01:58:19+01:00",
       "lastRunStatus": "succeeded",
-      "nextRunAt": "2026-12-14T08:37:00+01:00",
-      "summary": "Geen weekpost gemaakt: map DIH LinkedIn niet gekoppeld; toegang wacht op Toestaan op de Mac. Check ook of de post van 1-12 live staat.",
-      "approvalsPending": 2,
-      "runUrl": "https://claude.ai/code/session_01JMpixaNMWRT9YxRz5GtqAa"
+      "summary": "Gepauzeerd. Laatste run op 08-12 geslaagd.",
+      "approvalsPending": 0
     },
     "casoleo-instagram": {
       "state": "waiting",
       "lastRunAt": "2026-12-13T20:14:55+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2026-12-20T09:58:00+01:00",
-      "summary": "Posts voor 14–19 dec staan als concept klaar. Wacht op keuze voor de laadpaal-video en akkoord om in te plannen.",
+      "summary": "Posts 14–19 dec staan als concept klaar, nog niets ingepland. Wacht op je keuze (A/B) voor de laadpaal-video en 'plan in'.",
       "approvalsPending": 1,
       "runUrl": "https://claude.ai/code/session_01JMpixZut3YsKUr44wrMJYi"
     },
@@ -58,18 +56,16 @@
       "state": "paused",
       "lastRunAt": "2026-11-26T13:42:56+01:00",
       "lastRunStatus": "succeeded",
-      "summary": "Routine staat uit. Laatste run 26-11: laadpaal-video als concept in Publora klaargezet.",
-      "approvalsPending": 0,
-      "runUrl": "https://claude.ai/code/session_01JMpixcEpdTKuxf8WwC4EGt"
+      "summary": "Gepauzeerd. Laatste run op 26-11 geslaagd.",
+      "approvalsPending": 0
     },
     "casoleo-maandbriefing": {
       "state": "waiting",
       "lastRunAt": "2026-12-01T12:45:37+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2027-01-01T09:38:00+01:00",
-      "summary": "Briefing december goedgekeurd en verwerkt; video's met eigenaar in beeld gepauzeerd. Wacht op 1 vraag over de andere agents.",
-      "approvalsPending": 1,
-      "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
+      "summary": "Decemberbriefing verwerkt en in de wachtrij gezet. Open vraag: 'Kelvin in beeld'-regel ook uit video-agent en weekplanning halen?",
+      "approvalsPending": 1
     }
   }
 }
