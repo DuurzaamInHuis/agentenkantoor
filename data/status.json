@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:06:36+01:00",
+  "updatedAt": "2026-12-15T06:12:36+01:00",
   "agents": {
     "optima-content": {
       "state": "idle",
@@ -52,7 +52,8 @@
       "lastRunStatus": "succeeded",
       "nextRunAt": "2027-01-01T09:38:00+01:00",
       "summary": "Decemberbriefing verwerkt en in de wachtrij gezet. Open vraag: 'Kelvin in beeld'-regel ook uit video-agent en weekplanning halen?",
-      "approvalsPending": 1
+      "approvalsPending": 1,
+      "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
     }
   }
 }
