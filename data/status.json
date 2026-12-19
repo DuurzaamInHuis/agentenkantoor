@@ -1,56 +1,12 @@
 {
-  "updatedAt": "2026-12-19T02:46:52+01:00",
+  "updatedAt": "2026-12-19T18:42:18+01:00",
   "agents": {
-    "optima-content": {
-      "state": "idle",
-      "lastRunAt": "2026-12-13T09:46:44+01:00",
-      "nextRunAt": "2026-12-20T09:46:00+01:00",
-      "summary": "Gestart op zo 13-12 om 09:46; de chat staat in Cowork.",
-      "approvalsPending": 0
-    },
-    "dih-instagram": {
-      "state": "idle",
-      "lastRunAt": "2026-12-18T06:46:41+01:00",
-      "nextRunAt": "2026-12-19T06:46:27+01:00",
-      "summary": "Gestart op vr 18-12 om 06:46; de chat staat in Cowork.",
-      "approvalsPending": 0
-    },
-    "dih-dashboard": {
-      "state": "paused",
-      "lastRunAt": "2026-11-30T06:48:05+01:00",
-      "summary": "Gepauzeerd; takenlijst sinds 29-11 niet ververst. 6 urgente taken voor vandaag.",
-      "approvalsPending": 6,
-      "todo": [
-        "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
-        "Lead spouwmuurisolatie: reactie partner afwachten (deadline verlopen)",
-        "Lead kozijnen: reactie fabrikant afwachten (deadline verlopen)",
-        "Lead energielabel: label afmaken (deadline verlopen)",
-        "Lead kozijnen: subsidies toelichten (deadline verlopen)",
-        "Lead ISDE spouwmuurisolatie: subsidie aanvragen (deadline verlopen)"
-      ],
-      "todoEnc": {
-        "v": 1,
-        "iter": 200000,
-        "salt": "ye8zGJYm3bqzSNfiIs5evA==",
-        "iv": "HE4pek0qto5M2IT0",
-        "ct": "KJ7JIW/htrhgB72B77tCfe5UqsUatvw7oKEHhvs9dyXy2kwNfX2LaXr09+2r45eQmsdZ447qhQfLr3FuwtPr5qRZWY+r9itqopmHT24ZX0EFL9cEg4cmxOsZ3BbCT70O11r9pK4TkSuPN3LuoOpRkdQIRCNrZJFETLiggvyvrorZOy/DxKDeIKabYMfr0I+BVSL5+Qtu76csU3s5AEYVhsmFpGlz4hfDxOlCG0ue2U+sMgK984yx/ilc3vxu81nhxrOPVNAJ0H0IxtGTMqsRJDu+NVuoEuz6OLYfrjHackWHhfDqFMQuuQRYnJe3QfWZJ24VqNSum+Ui7PPfQ3MkxgMZHARBErnQpMI5t7VBHWAGb1Y0cIu/ZNVnl3YH6ubtSRI4RNyf4fsaz8m+FEqkZik/Nu3SPSJbkdBHjwY0Rz+dtRchQAqkl9OYltYhcDMPa0Ojz4LLCNTXy7k46zVNx5QcP6f7f4vsSEpT02JCFQ6Ulk/nJZvMbXQng1FuXtYO0ACqK09o571KFKcOrKZt0sv2u/jX6+8jsx9/tG5PQr52BSQmSOcUjHWCVBZRAFJSA3TwErg/ZTNipVCa"
-      }
-    },
-    "dih-linkedin": {
-      "state": "waiting",
-      "lastRunAt": "2026-12-14T18:17:14+01:00",
-      "lastRunStatus": "succeeded",
-      "nextRunAt": "2026-12-21T08:37:00+01:00",
-      "summary": "Geen concept gemaakt: geen toegang tot de map DIH LinkedIn. Geef toegang en antwoord 'klaar'; check ook of de post van 1 december online staat.",
-      "approvalsPending": 2,
-      "runUrl": "https://claude.ai/code/session_01JMpixcTZ6qaGQS6GVQLJPJ"
-    },
     "casoleo-instagram": {
       "state": "waiting",
       "lastRunAt": "2026-12-13T20:14:55+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2026-12-20T09:58:00+01:00",
-      "summary": "Posts 14–19 dec staan als concept klaar, nog niets ingepland. Wacht op je keuze (A/B) voor de laadpaal-video en 'plan in'.",
+      "summary": "Posts voor 14–19 dec staan als concept klaar. Wacht op keuze voor de laadpaal-video en akkoord om in te plannen.",
       "approvalsPending": 1,
       "runUrl": "https://claude.ai/code/session_01JMpixZut3YsKUr44wrMJYi"
     },
@@ -58,7 +14,7 @@
       "state": "paused",
       "lastRunAt": "2026-11-26T13:42:56+01:00",
       "lastRunStatus": "succeeded",
-      "summary": "Gepauzeerd. Laatste run op 26-11 geslaagd.",
+      "summary": "Staat uit. Laatste run op 26 nov is geslaagd.",
       "approvalsPending": 0
     },
     "casoleo-maandbriefing": {
@@ -66,9 +22,53 @@
       "lastRunAt": "2026-12-01T12:45:37+01:00",
       "lastRunStatus": "succeeded",
       "nextRunAt": "2027-01-01T09:38:00+01:00",
-      "summary": "Decemberbriefing verwerkt en in de wachtrij gezet. Open vraag: 'Kelvin in beeld'-regel ook uit video-agent en weekplanning halen?",
+      "summary": "Briefing december klaar en goedgekeurd; video's in beeld gepauzeerd. Vraagt of die regel ook uit de video-agent en weekplanning moet.",
       "approvalsPending": 1,
       "runUrl": "https://claude.ai/code/session_01JMpixeYADhFCRyC14auauC"
+    },
+    "dih-instagram": {
+      "state": "idle",
+      "lastRunAt": "2026-12-19T06:46:47+01:00",
+      "nextRunAt": "2026-12-20T06:46:27+01:00",
+      "summary": "Gestart om 06:46; de chat staat in Cowork.",
+      "approvalsPending": 0
+    },
+    "dih-dashboard": {
+      "state": "paused",
+      "lastRunAt": "2026-11-30T06:48:05+01:00",
+      "summary": "Staat uit sinds 30 nov; takenlijst is van 29 nov. 6 urgente taken voor vandaag.",
+      "approvalsPending": 6,
+      "todo": [
+        "DIH administratie: algemene voorwaarden betalen (deadline verlopen)",
+        "Lead spouwmuurisolatie: reactie afwachten (deadline verlopen)",
+        "Lead kozijnen: reactie afwachten (deadline verlopen)",
+        "Lead energielabel: label afmaken (deadline verlopen)",
+        "Lead kozijnen: subsidies toelichten (deadline verlopen)",
+        "Lead ISDE spouwmuurisolatie: subsidie aanvragen (deadline verlopen)"
+      ],
+      "todoEnc": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "K/zVqq+1yZQ5dwGKMNTlrQ==",
+        "iv": "vB6PMfI4MU/owNb3",
+        "ct": "fMNi7IcPIismDDybFIjpoIzvklkBzpXJ5alaJh8qUPgY4kzAZRHGszSb5ZJPHh59WZy+vkTCktTVv6tocMRno64GF+h9ICKjWe5nZHXPKWEIwu097ZFOWhyVcTHqMK70p5Pt0V/4+/+aVtU++eRKyx5LVbIWlA51z84JQEwdxmYyW/0CScSHyT67sEF+2z9vS1mDV/MT+xTPKlbPQ6SPa/fBsHl1QlOk9J9m4O59NqSijxIzpO30w2EplbJRKtedbKC4a9FWpiUa90Te/D6pcmyrZZ4+EKwB3S48Lmzi8GftI2vO+bkjKNrZ+AF04ixGvUCfze5qcICaOxM+F0zWLeXp6MYdTl3MWFpCLpNS+VjF+hYyJvdLu+ITRbvUIATIlZZoygVGwzyzcxdece+NYdS0nKO/MQCde2fCClq7ye0eKwamgpeHHYGafuyhw/oc9J/vobNpbZBICfRUBxMKqBoiO8b0aaNvClDvCf+HNMgsxpFYK8ayxYjDNZMooIBPMr8hb6n1V06C/DYHmlM7LaryjAC/qsSo+RKG4gI3VfKY"
+      }
+    },
+    "dih-linkedin": {
+      "state": "waiting",
+      "lastRunAt": "2026-12-14T18:17:14+01:00",
+      "lastRunStatus": "succeeded",
+      "nextRunAt": "2026-12-21T08:37:00+01:00",
+      "summary": "Geen concept gemaakt: de map DIH LinkedIn was niet gekoppeld. Wacht op toegang en een check of de post van 1 dec online staat.",
+      "approvalsPending": 2,
+      "runUrl": "https://claude.ai/code/session_01JMpixcTZ6qaGQS6GVQLJPJ"
+    },
+    "optima-content": {
+      "state": "idle",
+      "lastRunAt": "2026-12-13T09:46:44+01:00",
+      "nextRunAt": "2026-12-20T09:46:00+01:00",
+      "summary": "Gestart op 13 dec om 09:46; de chat staat in Cowork.",
+      "approvalsPending": 0
     }
   }
 }
