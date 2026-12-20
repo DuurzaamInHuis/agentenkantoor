@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-12-20T16:10:24+01:00",
+  "updatedAt": "2026-12-20T17:10:25+01:00",
   "agents": {
     "casoleo-instagram": {
-      "state": "paused",
-      "lastRunAt": "2026-12-13T20:14:55+01:00",
+      "state": "waiting",
+      "lastRunAt": "2026-12-20T16:26:21+01:00",
       "lastRunStatus": "succeeded",
-      "summary": "Staat uit. Laatste run op 13 dec geslaagd; posts voor 14–19 dec stonden als concept klaar.",
-      "approvalsPending": 0,
-      "runUrl": "https://claude.ai/code/session_01JMpixZut3YsKUr44wrMJYi"
+      "nextRunAt": "2026-12-27T09:58:00+01:00",
+      "summary": "Week 21–26 dec staat als concept klaar (Reel laadpaal, carrousel meter aflezen). Wacht op akkoord om in te plannen.",
+      "approvalsPending": 1,
+      "runUrl": "https://claude.ai/code/session_01JMpixcsvJdi4h4fWP8cDuG"
     },
     "casoleo-video": {
       "state": "paused",
